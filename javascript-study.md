@@ -1,2 +1,2 @@
-# Welcome to the javascript-study wiki!
+### Welcome to the javascript-study wiki!
 
